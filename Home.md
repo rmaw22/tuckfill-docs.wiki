@@ -1,0 +1,16 @@
+**English** · [Bahasa Indonesia](Home-(ID))
+
+Tuckfill is a Chrome extension for the text you keep typing into forms: test emails, passwords, addresses, templates. Save it once, then fill any field from a small button inside it. Everything is stored **encrypted on your own computer** and never sent anywhere.
+
+> This guide also ships inside the Tuckfill zip as `PANDUAN.html` (Indonesian). It opens offline and prints to PDF.
+
+## Contents
+
+1. [[Install|Install]]
+2. [[Getting started|Getting-started]]
+3. [[Turn on for a site|Turn-on-for-a-site]]
+4. [[Fill a field|Fill-a-field]]
+5. [[Sets: fill several fields at once|Sets]]
+6. [[Touch ID, auto-lock & backup|Touch-ID-auto-lock-and-backup]]
+7. [[Report a bug|Report-a-bug]]
+8. [[Limits & FAQ|Limits-and-FAQ]]
