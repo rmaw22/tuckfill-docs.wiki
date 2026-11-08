@@ -11,6 +11,6 @@ Tuckfill adalah Chrome extension untuk teks yang sering kamu ketik di form: emai
 3. [[Turn on for a site|Turn-on-for-a-site-(ID)]]
 4. [[Fill a field|Fill-a-field-(ID)]]
 5. [[Sets: fill several fields at once|Sets-(ID)]]
-6. [[Touch ID, auto-lock & backup|Touch-ID-auto-lock-and-backup-(ID)]]
+6. [[Lock, PIN, Touch ID & backup|Touch-ID-auto-lock-and-backup-(ID)]]
 7. [[Report a bug|Report-a-bug-(ID)]]
 8. [[Limits & FAQ|Limits-and-FAQ-(ID)]]

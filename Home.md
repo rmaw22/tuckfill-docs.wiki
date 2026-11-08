@@ -11,6 +11,6 @@ Tuckfill is a Chrome extension for the text you keep typing into forms: test ema
 3. [[Turn on for a site|Turn-on-for-a-site]]
 4. [[Fill a field|Fill-a-field]]
 5. [[Sets: fill several fields at once|Sets]]
-6. [[Touch ID, auto-lock & backup|Touch-ID-auto-lock-and-backup]]
+6. [[Lock, PIN, Touch ID & backup|Touch-ID-auto-lock-and-backup]]
 7. [[Report a bug|Report-a-bug]]
 8. [[Limits & FAQ|Limits-and-FAQ]]

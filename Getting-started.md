@@ -8,7 +8,7 @@ Click the Tuckfill icon and create a **passphrase** of at least 10 characters. I
 > [!WARNING]
 > **Remember it.** If you forget it, your data can't be recovered by anyone.
 
-You enter it once per browser session. After that you can use Touch ID (see [section 6](Touch-ID-auto-lock-and-backup)).
+You enter it once each time Chrome starts. After your computer locks, a 6-digit PIN or Touch ID is enough (see [section 6](Touch-ID-auto-lock-and-backup)).
 
 <img src="https://raw.githubusercontent.com/rmaw22/tuckfill-docs/main/images/setup.jpg" width="300" alt="Tuckfill setup screen: create a passphrase">
 

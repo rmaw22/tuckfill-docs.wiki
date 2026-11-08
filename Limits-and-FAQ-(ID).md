@@ -12,4 +12,4 @@ Pastikan site switch di popup sudah on. Tuckfill cuma jalan di halaman http/http
 Harusnya nggak, karena Tuckfill punya ID yang tetap di folder mana pun. Pastikan versi lama sudah di-*remove* (jangan sampai ada dua Tuckfill terpasang), lalu buka popup lagi. Kalau masih kosong, restore dari backup dan laporkan.
 
 **Lupa passphrase?**
-Nggak bisa dipulihkan. Pilih "Forgot passphrase?" untuk reset (semua entry terhapus), lalu restore dari backup kalau punya.
+Kalau Tuckfill masih terbuka, atau bisa dibuka pakai PIN / Touch ID: Settings → **Change passphrase** (atau **Forgot it? Set a new one** di layar Quick check), lalu konfirmasi pakai PIN atau Touch ID. Kalau sudah ke-lock penuh dan nggak punya Touch ID, passphrase nggak bisa dipulihkan: pilih "Forgot passphrase?" untuk reset (semua entry terhapus), lalu restore dari backup kalau punya.

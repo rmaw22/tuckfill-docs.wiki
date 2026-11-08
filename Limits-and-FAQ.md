@@ -12,4 +12,4 @@ Check that the site switch in the popup is on. Tuckfill only runs on regular htt
 They shouldn't: Tuckfill keeps the same ID whatever folder it's in. Make sure the old version is *removed* (never have two Tuckfills installed), then open the popup again. If it's still empty, restore from a backup and report it.
 
 **Forgot your passphrase?**
-It can't be recovered. Choose "Forgot passphrase?" to reset (all entries are deleted), then restore from a backup if you have one.
+If Tuckfill is still open, or opens with your PIN or Touch ID: Settings → **Change passphrase** (or **Forgot it? Set a new one** on the Quick check screen), and confirm with your PIN or Touch ID. Once it's fully locked and you have no Touch ID, it can't be recovered: choose "Forgot passphrase?" to reset (all entries are deleted), then restore from a backup if you have one.

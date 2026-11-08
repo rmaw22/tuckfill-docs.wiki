@@ -8,7 +8,7 @@ Klik ikon Tuckfill, lalu buat **passphrase** minimal 10 karakter. Passphrase ini
 > [!WARNING]
 > **Ingat baik-baik.** Kalau lupa, data nggak bisa dipulihkan, oleh siapa pun.
 
-Passphrase cukup dimasukkan sekali per browser session. Setelah itu kamu bisa pakai Touch ID (lihat [section 6](Touch-ID-auto-lock-and-backup-(ID))).
+Passphrase cukup dimasukkan sekali tiap Chrome dibuka. Setelah laptop dikunci, cukup PIN 6 angka atau Touch ID (lihat [section 6](Touch-ID-auto-lock-and-backup-(ID))).
 
 <img src="https://raw.githubusercontent.com/rmaw22/tuckfill-docs/main/images/setup.jpg" width="300" alt="Layar setup Tuckfill: create a passphrase">
 
