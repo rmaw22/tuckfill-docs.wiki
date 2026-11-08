@@ -7,7 +7,7 @@
 5. [[Sets|Sets]]
 6. [[Lock, PIN, Touch ID & backup|Touch-ID-auto-lock-and-backup]]
 7. [[Report a bug|Report-a-bug]]
-8. [[Limits & FAQ|Limits-and-FAQ]]
+8. [[FAQ & limits|Limits-and-FAQ]]
 
 **[[Bahasa Indonesia|Home-(ID)]]**
 
@@ -18,4 +18,4 @@
 5. [[Sets|Sets-(ID)]]
 6. [[Lock, PIN, Touch ID & backup|Touch-ID-auto-lock-and-backup-(ID)]]
 7. [[Report a bug|Report-a-bug-(ID)]]
-8. [[Limits & FAQ|Limits-and-FAQ-(ID)]]
+8. [[FAQ & limits|Limits-and-FAQ-(ID)]]

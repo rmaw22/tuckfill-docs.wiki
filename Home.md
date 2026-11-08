@@ -4,6 +4,8 @@ Tuckfill is a Chrome extension for the text you keep typing into forms: test ema
 
 > This guide also ships inside the Tuckfill zip as `PANDUAN.html` (Indonesian). It opens offline and prints to PDF.
 
+**Quick answers** (how to install, how to use, where your data lives, is it safe, random values): see the [FAQ](Limits-and-FAQ).
+
 ## Contents
 
 1. [[Install|Install]]
@@ -13,4 +15,4 @@ Tuckfill is a Chrome extension for the text you keep typing into forms: test ema
 5. [[Sets: fill several fields at once|Sets]]
 6. [[Lock, PIN, Touch ID & backup|Touch-ID-auto-lock-and-backup]]
 7. [[Report a bug|Report-a-bug]]
-8. [[Limits & FAQ|Limits-and-FAQ]]
+8. [[FAQ & limits|Limits-and-FAQ]]
