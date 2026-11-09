@@ -8,7 +8,7 @@ Click the Tuckfill icon and create a **passphrase** of at least 10 characters. I
 > [!WARNING]
 > **Remember it.** If you forget it, your data can't be recovered by anyone.
 
-You enter it once each time Chrome starts. After your computer locks, a 6-digit PIN or Touch ID is enough (see [section 6](Touch-ID-auto-lock-and-backup)).
+You enter it once each time Chrome starts. After your computer locks, a 6-digit PIN or Touch ID is enough (see [section 7](Touch-ID-auto-lock-and-backup)).
 
 <img src="https://raw.githubusercontent.com/rmaw22/tuckfill-docs/main/images/setup.jpg" width="300" alt="Tuckfill setup screen: create a passphrase">
 
@@ -17,7 +17,7 @@ You enter it once each time Chrome starts. After your computer locks, a 6-digit 
 Click **Add** in the **Get started** checklist, fill in **Name** and **Value**, then click **Add entry**.
 
 - **Secret**: for passwords and tokens. Masked (••••), not searchable, and can't be copied.
-- **Only on this site**: the entry shows up only on the site you have open. Turn it off to show it everywhere.
+- **Only on this site**: the entry shows up only on the site you have open. Turn it off to show it everywhere. It can cover several sites, ports or `*.domain` too: see [Many sites & entries](Many-sites-and-entries).
 - **Group**: optional, to keep things together, e.g. "Staging ACME".
 
 <img src="https://raw.githubusercontent.com/rmaw22/tuckfill-docs/main/images/add-single.jpg" width="300" alt="Add entry form with the value qa+{{random}}@acme.test">

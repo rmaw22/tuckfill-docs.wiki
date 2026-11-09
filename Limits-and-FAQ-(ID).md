@@ -56,6 +56,12 @@ Cocok buat tes daftar akun yang butuh email atau username baru tiap kali, catata
 **Tombol nggak muncul di field?**
 Pastikan site switch di popup sudah on. Tuckfill cuma jalan di halaman http/https biasa, nggak jalan di halaman `chrome://` atau Chrome Web Store.
 
+**Switch site nggak bisa dimatikan?**
+Site itu nyala lewat wildcard, misalnya `*.acme.test`. Matikan wildcard-nya di Settings → Sites, atau di halaman All entries → Sites.
+
+**Entry nggak muncul di site yang benar?**
+Cek site di entry itu. `localhost:8080` nggak muncul di `localhost:3000`; pakai `localhost` saja untuk semua port.
+
 **Entry hilang setelah update?**
 Harusnya nggak, karena Tuckfill punya ID yang tetap di folder mana pun. Pastikan versi lama sudah di-*remove* (jangan sampai ada dua Tuckfill terpasang), lalu buka popup lagi. Kalau masih kosong, restore dari backup dan laporkan.
 

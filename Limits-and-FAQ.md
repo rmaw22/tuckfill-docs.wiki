@@ -56,6 +56,12 @@ Handy for sign-up tests that need a new email or username every time, unique ord
 **The button doesn't show up in a field?**
 Check that the site switch in the popup is on. Tuckfill only runs on regular http/https pages, not on `chrome://` pages or the Chrome Web Store.
 
+**The site switch won't turn off?**
+That site is on through a wildcard, like `*.acme.test`. Turn the wildcard off in Settings → Sites, or on the All entries page → Sites.
+
+**An entry doesn't show up on the right site?**
+Check the entry's sites. `localhost:8080` doesn't show up on `localhost:3000`; use plain `localhost` for every port.
+
 **My entries disappeared after an update?**
 They shouldn't: Tuckfill keeps the same ID whatever folder it's in. Make sure the old version is *removed* (never have two Tuckfills installed), then open the popup again. If it's still empty, restore from a backup and report it.
 
