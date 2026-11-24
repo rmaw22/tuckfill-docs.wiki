@@ -7,7 +7,7 @@ All of this lives in **Settings** (the sliders icon at the top right of the popu
 
 **Touch ID / Windows Hello.** Settings → Lock → **Unlock with Touch ID**, or accept the offer after you type your passphrase. Save the passkey to **iCloud Keychain** or **Google Password Manager**, not "This Chrome profile". Tuckfill still asks for your passphrase every 2 weeks so you don't forget it. Inside web pages, Touch ID works on https sites only.
 
-**Auto-lock.** Tuckfill locks when your computer locks or sleeps, after an hour away from it, and when Chrome closes. Prefer a timer (5 minutes to 4 hours)? Change it in Settings → Lock.
+**Auto-lock.** Tuckfill locks when your computer locks or sleeps, after an hour away from it, and when the browser (or its last window) closes. Firefox can't tell when the computer locks, so there it locks after 15 minutes away; Safari can't see any activity, so there it locks 15 minutes after you last used Tuckfill. Prefer a timer (5 minutes to 4 hours), or only when you close the browser? Change it in Settings → Lock. Touch ID works in Chrome and Safari, not in Firefox.
 
 **6-digit PIN.** Settings → Lock → **Set PIN**, or accept the offer after you type your passphrase. After your computer locks, just type the PIN (or use Touch ID). When Chrome restarts, your passphrase or Touch ID is still needed. 5 wrong PINs lock Tuckfill fully. Forgot the PIN? Choose **Forgot PIN? Use passphrase**, then set a new one in Settings.
 

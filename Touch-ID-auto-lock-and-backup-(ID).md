@@ -7,7 +7,7 @@ Semuanya ada di **Settings** (ikon slider di kanan atas popup).
 
 **Touch ID / Windows Hello.** Buka Settings → Lock → **Unlock with Touch ID**, atau terima tawarannya setelah kamu memasukkan passphrase. Simpan passkey-nya ke **iCloud Keychain** atau **Google Password Manager**, jangan ke "This Chrome profile". Passphrase tetap diminta tiap 2 minggu supaya nggak lupa. Di dalam halaman web, Touch ID cuma jalan di site https.
 
-**Kunci otomatis.** Tuckfill ikut ke-lock saat laptop dikunci atau sleep, setelah 1 jam laptop nggak disentuh, dan saat Chrome ditutup. Mau pakai timer (5 menit–4 jam)? Atur di Settings → Lock.
+**Kunci otomatis.** Tuckfill ikut ke-lock saat laptop dikunci atau sleep, setelah 1 jam laptop nggak disentuh, dan saat browser (atau window terakhirnya) ditutup. Firefox nggak tahu kapan laptop dikunci, jadi di sana ke-lock setelah 15 menit laptop nggak disentuh; Safari nggak bisa melihat aktivitas sama sekali, jadi di sana ke-lock 15 menit setelah terakhir pakai Tuckfill. Mau pakai timer (5 menit–4 jam), atau hanya saat browser ditutup? Atur di Settings → Lock. Touch ID bisa di Chrome dan Safari, belum bisa di Firefox.
 
 **PIN 6 angka.** Settings → Lock → **Set PIN**, atau terima tawarannya setelah kamu memasukkan passphrase. Setelah laptop dikunci, cukup ketik PIN (atau Touch ID). Setelah Chrome ditutup, tetap perlu passphrase atau Touch ID. Salah PIN 5 kali, Tuckfill ke-lock penuh. Lupa PIN? Pilih **Forgot PIN? Use passphrase**, lalu buat PIN baru di Settings.
 
