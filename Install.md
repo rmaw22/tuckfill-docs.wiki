@@ -1,7 +1,7 @@
 **English** · [Bahasa Indonesia](Install-(ID))
 
 
-**Download:** [tuckfill-0.6.1-beta.1.zip](https://github.com/rmaw22/tuckfill-docs/releases/download/v0.6.1-beta.1/tuckfill-0.6.1-beta.1.zip) for Chrome and Safari (beta). Firefox: [tuckfill-firefox-0.6.0-beta.2.xpi](https://github.com/rmaw22/tuckfill-docs/releases/download/v0.6.0-beta.2/tuckfill-firefox-0.6.0-beta.2.xpi). Newer versions show up on the [Releases](https://github.com/rmaw22/tuckfill-docs/releases) page.
+**Download:** [tuckfill-0.6.1-beta.1.zip](https://github.com/rmaw22/tuckfill-docs/releases/download/v0.6.1-beta.1/tuckfill-0.6.1-beta.1.zip) for Chrome and Safari (beta). Firefox: [tuckfill-firefox-0.6.1-beta.1.xpi](https://github.com/rmaw22/tuckfill-docs/releases/download/v0.6.1-beta.1/tuckfill-firefox-0.6.1-beta.1.xpi). Newer versions show up on the [Releases](https://github.com/rmaw22/tuckfill-docs/releases) page.
 
 ## Chrome (and Edge, Brave)
 
